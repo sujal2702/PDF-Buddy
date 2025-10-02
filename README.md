@@ -1,8 +1,8 @@
-# PDF Chatbot with AI Integration
+# InsightDocs – AI-Powered Document Analysis Platform
 
 A powerful Flask-based web application that allows users to upload PDF documents, extract their content (text and images), and interact with the content through an AI-powered chatbot interface.
 
-## 🚀 Features
+# 🚀 Features
 
 ### 🔐 User Authentication
 - **Secure user management** with MongoDB and bcrypt password hashing
